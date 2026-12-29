@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chameleon Bolometer</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="game-container" class="game-container">
+    <canvas id="gameCanvas" aria-label="Chameleon Bolometer Game Canvas"></canvas>
+
+    <!-- Title Screen Overlay -->
+    <section id="title-overlay" class="overlay overlay--visible" aria-label="Title Screen">
+      <div class="title-card">
+        <div class="title-badge">THERMAL SPECTRUM PROTOCOL</div>
+        <h1 class="game-title">
+          <span class="title-word title-word--chameleon">CHAMELEON</span>
+          <span class="title-word title-word--bolometer">BOLOMETER</span>
+        </h1>
+        <p class="game-subtitle">
+          Shift your spectrum. Read the dark. Survive the chromatic jungle.
+        </p>
+
+        <div class="title-actions">
+          <button id="start-btn" class="btn btn--primary" type="button">
+            Start Game
+          </button>
+        </div>
+
+        <div class="controls-hint">
+          <span><kbd>WASD</kbd> / <kbd>Arrows</kbd> Move</span>
+          <span><kbd>Mouse</kbd> Aim</span>
+          <span><kbd>P</kbd> / <kbd>Esc</kbd> Pause</span>
+          <span><kbd>1</kbd> / <kbd>2</kbd> Levels</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimal In-Game HUD Overlay (Foundation Only) -->
+    <header id="hud-overlay" class="hud" aria-label="Game HUD">
+      <div class="hud__left">
+        <span id="hud-level-badge" class="hud__badge">LEVEL 1</span>
+        <span id="hud-level-name" class="hud__name">Canopy Threshold</span>
+      </div>
+      <div class="hud__right">
+        <button id="btn-level-1" class="btn btn--chip" type="button">L1</button>
+        <button id="btn-level-2" class="btn btn--chip" type="button">L2</button>
+        <button id="btn-pause" class="btn btn--chip" type="button">Pause</button>
+        <button id="btn-title" class="btn btn--chip" type="button">Title</button>
+      </div>
+    </header>
+
+    <!-- Pause Overlay -->
+    <section id="pause-overlay" class="overlay overlay--dim" aria-label="Pause Menu">
+      <div class="pause-card">
+        <h2 class="pause-title">PAUSED</h2>
+        <div class="pause-actions">
+          <button id="resume-btn" class="btn btn--primary" type="button">Resume</button>
+          <button id="pause-title-btn" class="btn btn--secondary" type="button">Return to Title</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
